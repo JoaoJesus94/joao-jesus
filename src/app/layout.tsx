@@ -38,7 +38,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
   return (
     <ThemeContextProvider themeFromCookies={themeFromCookies}>
-      <html lang='en' className={cx(themeFromCookies, dmSans.variable, poppins.variable)}>
+      <html
+        lang='en'
+        data-scroll-behavior='smooth'
+        className={cx(themeFromCookies, dmSans.variable, poppins.variable)}
+      >
         <head />
         {isMaintenanceMode ? (
           <Maintenance />
