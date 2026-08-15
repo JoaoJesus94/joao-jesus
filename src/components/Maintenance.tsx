@@ -2,7 +2,7 @@ import Image from 'next/image'
 
 export function Maintenance() {
   return (
-    <body className=' bg-[#2D353F] text-white font-body pt-6 px-6 max-w-screen-lg m-auto transition-colors duration-300'>
+    <body className=' bg-[#2D353F] text-white font-body pt-6 px-6 max-w-5xl m-auto transition-colors duration-300'>
       <div className='flex flex-col items-center text-center'>
         <span>
           <h1 className='font-heading text-4xl font-medium leading-normal'>joaojesus.dev</h1>

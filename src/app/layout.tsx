@@ -48,7 +48,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <Maintenance />
         ) : (
           <>
-            <body className='bg-white dark:bg-background text-black dark:text-white font-body pt-6 px-6 max-w-screen-lg m-auto transition-colors duration-300'>
+            <body className='bg-white dark:bg-background text-black dark:text-white font-body pt-6 px-6 max-w-5xl m-auto transition-colors duration-300'>
               <Header />
               {children}
               <Analytics />

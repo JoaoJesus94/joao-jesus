@@ -1,6 +1,6 @@
 import type { Config } from 'tailwindcss'
 import plugin from 'tailwindcss/plugin'
-import { fontFamily } from 'tailwindcss/defaultTheme'
+import defaultTheme from 'tailwindcss/defaultTheme'
 
 export default {
   darkMode: 'class',
@@ -29,8 +29,8 @@ export default {
         'skill-dark': '#bd8af984',
       },
       fontFamily: {
-        heading: ['var(--font-poppins)', ...fontFamily.sans],
-        body: ['var(--font-dm-sans)', ...fontFamily.sans],
+        heading: ['var(--font-poppins)', ...defaultTheme.fontFamily.sans],
+        body: ['var(--font-dm-sans)', ...defaultTheme.fontFamily.sans],
       },
     },
   },
