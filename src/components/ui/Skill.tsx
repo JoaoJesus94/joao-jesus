@@ -1,5 +1,5 @@
 import {
-  SiCss3,
+  SiCss,
   SiGit,
   SiHtml5,
   SiJavascript,
@@ -17,7 +17,7 @@ import {
 } from 'react-icons/si'
 
 const SKILL_ICON_MAPPER = {
-  CSS: SiCss3,
+  CSS: SiCss,
   git: SiGit,
   HTML: SiHtml5,
   JavaScript: SiJavascript,
