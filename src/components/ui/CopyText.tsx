@@ -1,5 +1,5 @@
 import { cx } from 'class-variance-authority'
-import { HTMLAttributes } from 'react'
+import type { HTMLAttributes } from 'react'
 
 export function CopyText({ children, className, ...props }: HTMLAttributes<HTMLParagraphElement>) {
   return (

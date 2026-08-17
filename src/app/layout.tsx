@@ -9,7 +9,7 @@ import { cookies } from 'next/headers'
 
 import { Header } from '@/components/Header'
 import { Maintenance } from '@/components/Maintenance'
-import { ThemeContextProvider } from '@/context/ThemeContextProvider'
+import { type IThemeContext, ThemeContextProvider } from '@/context/ThemeContextProvider'
 
 export const metadata: Metadata = {
   title: 'João Jesus | Frontend Engineer',
@@ -47,14 +47,12 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {isMaintenanceMode ? (
           <Maintenance />
         ) : (
-          <>
-            <body className='bg-white dark:bg-background text-black dark:text-white font-body pt-6 px-6 max-w-5xl m-auto transition-colors duration-300'>
-              <Header />
-              {children}
-              <Analytics />
-              <SpeedInsights />
-            </body>
-          </>
+          <body className='bg-white dark:bg-background text-black dark:text-white font-body pt-6 px-6 max-w-5xl m-auto transition-colors duration-300'>
+            <Header />
+            {children}
+            <Analytics />
+            <SpeedInsights />
+          </body>
         )}
       </html>
     </ThemeContextProvider>

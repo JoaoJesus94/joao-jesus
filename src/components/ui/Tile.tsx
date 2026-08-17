@@ -1,6 +1,6 @@
 import { cx } from 'class-variance-authority'
-import { HTMLAttributes } from 'react'
 import Image from 'next/image'
+import type { HTMLAttributes } from 'react'
 
 interface TileProps extends HTMLAttributes<HTMLDivElement> {
   iconSrc: string

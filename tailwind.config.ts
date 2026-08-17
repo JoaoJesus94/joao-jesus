@@ -1,6 +1,6 @@
 import type { Config } from 'tailwindcss'
-import plugin from 'tailwindcss/plugin'
 import defaultTheme from 'tailwindcss/defaultTheme'
+import plugin from 'tailwindcss/plugin'
 
 export default {
   darkMode: 'class',
@@ -18,9 +18,7 @@ export default {
           '100%': { transform: 'translateY(-5%)' },
         },
       },
-      animation: {
-        'slow-bounce': 'slow-bounce 4s ease-in-out infinite',
-      },
+      animation: { 'slow-bounce': 'slow-bounce 4s ease-in-out infinite' },
       screens: { xs: '425px' },
       colors: {
         background: '#0B1238',
@@ -35,7 +33,7 @@ export default {
     },
   },
   plugins: [
-    plugin(function ({ addUtilities }) {
+    plugin(({ addUtilities }) => {
       addUtilities({
         '.gradient-heading': {
           color: 'transparent',

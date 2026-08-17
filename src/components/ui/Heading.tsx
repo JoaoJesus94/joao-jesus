@@ -1,5 +1,5 @@
 import { cx } from 'class-variance-authority'
-import { HTMLAttributes } from 'react'
+import type { HTMLAttributes } from 'react'
 
 interface HeadingProps extends HTMLAttributes<HTMLHeadingElement> {
   highlight?: string

@@ -1,9 +1,9 @@
 'use client'
 
-import { RefAttributes } from 'react'
-import { cva, cx, VariantProps } from 'class-variance-authority'
-import { HTMLMotionProps, motion } from 'motion/react'
-import NextLink, { LinkProps as NextLinkProps } from 'next/link'
+import { cva, cx, type VariantProps } from 'class-variance-authority'
+import { type HTMLMotionProps, motion } from 'motion/react'
+import NextLink, { type LinkProps as NextLinkProps } from 'next/link'
+import type { RefAttributes } from 'react'
 
 const linkCva = cva('font-heading font-medium rounded-sm', {
   variants: {
@@ -42,5 +42,5 @@ export function Link({ href, children, variant, className, target, rel, ...props
     >
       {children}
     </MotionNextLink>
-  );
+  )
 }

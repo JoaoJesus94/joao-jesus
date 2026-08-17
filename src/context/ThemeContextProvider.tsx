@@ -1,19 +1,29 @@
 'use client'
 
-import { createContext, useState } from 'react'
+import { createContext, type ReactNode, useState } from 'react'
 
-const ThemeContext = createContext<IThemeContext>({
-  theme: undefined,
-  toggleTheme: undefined,
-})
+type Theme = 'light' | 'dark'
 
-function ThemeContextProvider({ themeFromCookies, children }: ThemeContextProviderProps) {
+export interface IThemeContext {
+  theme: Theme
+  toggleTheme?: () => void
+}
+
+interface ThemeContextProviderProps {
+  themeFromCookies: Theme
+  children: ReactNode
+}
+
+export const ThemeContext = createContext<IThemeContext>({ theme: 'light', toggleTheme: undefined })
+
+export function ThemeContextProvider({ themeFromCookies, children }: ThemeContextProviderProps) {
   const [currentTheme, setCurrentTheme] = useState<IThemeContext['theme']>(themeFromCookies)
 
   const toggleThemeHandler = () => {
     setCurrentTheme(prevTheme => {
       const newTheme = prevTheme === 'light' ? 'dark' : 'light'
-      document.documentElement.classList.replace(prevTheme!, newTheme)
+      document.documentElement.classList.replace(prevTheme, newTheme)
+      // biome-ignore lint/suspicious/noDocumentCookie: Cookie Store API isn't supported in Safari/Firefox yet
       document.cookie = `theme=${newTheme};`
       return newTheme
     })
@@ -25,5 +35,3 @@ function ThemeContextProvider({ themeFromCookies, children }: ThemeContextProvid
     </ThemeContext.Provider>
   )
 }
-
-export { ThemeContext, ThemeContextProvider }

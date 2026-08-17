@@ -1,19 +1,19 @@
 import {
   SiCss,
+  SiCypress,
   SiGit,
+  SiGraphql,
   SiHtml5,
   SiJavascript,
+  SiJest,
   SiReact,
   SiRedux,
+  SiStorybook,
+  SiTailwindcss,
   SiTypescript,
   SiVite,
   SiVitest,
-  SiJest,
-  SiTailwindcss,
-  SiGraphql,
-  SiCypress,
   SiWebpack,
-  SiStorybook,
 } from 'react-icons/si'
 
 const SKILL_ICON_MAPPER = {

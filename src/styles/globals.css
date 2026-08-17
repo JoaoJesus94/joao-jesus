@@ -1,9 +1,8 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
-@config '../../tailwind.config.ts';
+@config "../../tailwind.config.ts";
 
 @layer base {
-
   *,
   ::after,
   ::before,
